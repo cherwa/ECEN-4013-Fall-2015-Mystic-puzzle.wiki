@@ -1,6 +1,9 @@
 # Mystic Puzzle by Pandora's Boxers #
 
+
 ![](http://cdn-blog-assets.bigfishsites.com/Walkthroughs/Haunted-Hotel-III-Lonely-Dream/haunted-hotel-lonely-dream017.jpg)
+
+
 
 ## Project Lore
 Donatus came upon an ancient puzzle sitting upon a ruined desk. Being the adventurous sort to
@@ -33,6 +36,8 @@ correctly following a set of limitations. If the puzzle is completed incorrectly
 person attempting to solve it. If the puzzle lies incomplete after the time limit limitation is reached it will
 attempt to destroy the person attempting to solve it. 
 ##Project Description
+
+
 
 ### Team Members! ###
 
