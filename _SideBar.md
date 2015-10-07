@@ -1,1 +1,2 @@
-Home
+## [Home](https://github.com/cherwa/ECEN-4013-Fall-2015-Mystic-puzzle/wiki)
+
