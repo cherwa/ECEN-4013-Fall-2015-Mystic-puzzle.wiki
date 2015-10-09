@@ -49,4 +49,4 @@ attempt to destroy the person attempting to solve it.
 
 ## Current Block Diagram  
 
-![block](http://i.imgur.com/o8JqIIl.png "Block Diagram 1.0")
+![block](http://i.imgur.com/V9Nef5h.png "Block Diagram 1.0")
