@@ -3,6 +3,14 @@
 
 ![](http://cdn-blog-assets.bigfishsites.com/Walkthroughs/Haunted-Hotel-III-Lonely-Dream/haunted-hotel-lonely-dream017.jpg)
 
+## Team Members! 
+
+
+* Project Manager: Matthew Riley
+* Lead Engineer:   Matthew Dekoning
+* Team Member:     Ryan Lothe
+* Team Member:     Chengjie Lin
+* Team Member:     Jeff Bowles    
 
 
 ## Project Lore
@@ -10,7 +18,7 @@ Donatus came upon an ancient puzzle sitting upon a ruined desk. Being the advent
 just do and not think he presses the button on the side of the puzzle. Suddenly the piece to the
 puzzle appear around the puzzle and a timer appears above the puzzle.
 Does Donatus get lucky? If so go to paragraph two.  
-Does Donatus attempt the puzzle in his usual manner? If so go to paragraph three.
+Does Donatus attempt the puzzle in his usual manner? If so go to paragraph three.  
 Does Donatus choose to continue looking around ignoring the puzzle? If so go to paragraph four.
 2. Donatus looks at the pieces and by some miracle of the elder gods recognizes the scene the
 puzzle depicts. He easily finishes it just to prove to the other party members he remembers the
@@ -35,17 +43,21 @@ The mystic puzzle is a fickle device. The puzzle is primarily a means of restori
 correctly following a set of limitations. If the puzzle is completed incorrectly the puzzle will stun the
 person attempting to solve it. If the puzzle lies incomplete after the time limit limitation is reached it will
 attempt to destroy the person attempting to solve it. 
-##Project Description
+
+## Project Description  
 
 
 
-### Team Members! ###
+
+## Team Members! 
+
 
 * Project Manager: Matthew Riley
 * Lead Engineer:   Matthew Dekoning
 * Team Member:     Ryan Lothe
 * Team Member:     Chengjie Lin
-* Team Member:     Jeff Bowles  
+* Team Member:     Jeff Bowles    
 
+## Current Block Diagram  
 
-http://imgur.com/o8JqIIl
+![block](http://i.imgur.com/o8JqIIl.png "Block Diagram 1.0")
