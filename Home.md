@@ -47,17 +47,6 @@ attempt to destroy the person attempting to solve it.
 ## Project Description  
 
 
-
-
-## Team Members! 
-
-
-* Project Manager: Matthew Riley
-* Lead Engineer:   Matthew Dekoning
-* Team Member:     Ryan Lothe
-* Team Member:     Chengjie Lin
-* Team Member:     Jeff Bowles    
-
 ## Current Block Diagram  
 
 ![block](http://i.imgur.com/o8JqIIl.png "Block Diagram 1.0")
