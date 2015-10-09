@@ -9,20 +9,20 @@
 Donatus came upon an ancient puzzle sitting upon a ruined desk. Being the adventurous sort to
 just do and not think he presses the button on the side of the puzzle. Suddenly the piece to the
 puzzle appear around the puzzle and a timer appears above the puzzle.
-Does Donatus get lucky? If so go to paragraph two.
+Does Donatus get lucky? If so go to paragraph two.  
 Does Donatus attempt the puzzle in his usual manner? If so go to paragraph three.
 Does Donatus choose to continue looking around ignoring the puzzle? If so go to paragraph four.
 2. Donatus looks at the pieces and by some miracle of the elder gods recognizes the scene the
 puzzle depicts. He easily finishes it just to prove to the other party members he remembers the
 puzzle. As the final piece clicks into place a flash of green light appears and a gentle melody
 plays and the party suddenly feels invigorated and healed as if they had a full nights rest. The
-puzzle now shows a new timer and the button does nothing when pressed again.
+puzzle now shows a new timer and the button does nothing when pressed again.  
 3. Donatus stares at the pieces and though it is clear he has no idea what he is doing attempts to
 shove them into the puzzle base. Somehow he gets them all to fit but the scene depicted is
 clearly wrong and makes no sense to anyone in the party. The puzzle flashes a yellow light and a
 shrill noise and the entire party is knocked back and have trouble standing up and moving about.
 Slowly they regain their composure and proceed to yell at Donatus for his stupidity. A new timer
-appears and the button does nothing when pressed again.
+appears and the button does nothing when pressed again.  
 4. Donatus chooses to ignore the puzzle thinking that better treasure awaits in the desk. The
 timer slowly clicks down until it reaches zero. Suddenly a harsh red light emanates from the
 puzzle and a horrible screeching noise is heard and then fireballs, lightning strikes and all other
@@ -30,7 +30,7 @@ manners of elemental attacks erupt forth from the puzzle. The rest of the party 
 the back of the room and only take minor damage as they flee from the puzzle. Donatus being
 much closer and nowhere near as lucky is killed by the puzzle. After the puzzle settles the rest of
 the party enters the room. They find a dead Donatus and a puzzle that seems to be emitting a
-feeling of glee. No timer is present but the party is to afraid to press the button again.
+feeling of glee. No timer is present but the party is to afraid to press the button again.  
 The mystic puzzle is a fickle device. The puzzle is primarily a means of restoring health if completed
 correctly following a set of limitations. If the puzzle is completed incorrectly the puzzle will stun the
 person attempting to solve it. If the puzzle lies incomplete after the time limit limitation is reached it will
@@ -45,4 +45,9 @@ attempt to destroy the person attempting to solve it.
 * Lead Engineer:   Matthew Dekoning
 * Team Member:     Ryan Lothe
 * Team Member:     Chengjie Lin
-* Team Member:     Jeff Bowles
+* Team Member:     Jeff Bowles  
+
+[Block Diagram V 1.1]([Block Diagram V 1.1](http://i.imgur.com/ioS5qh6.png)   
+)   
+
+http://imgur.com/o8JqIIl
