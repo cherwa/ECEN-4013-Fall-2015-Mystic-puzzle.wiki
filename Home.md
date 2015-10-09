@@ -47,7 +47,6 @@ attempt to destroy the person attempting to solve it.
 * Team Member:     Chengjie Lin
 * Team Member:     Jeff Bowles  
 
-[Block Diagram V 1.1]([Block Diagram V 1.1](http://i.imgur.com/ioS5qh6.png)   
+[Block Diagram V 1.1]([Block Diagram V 1.1](http://i.imgur.com/o8JqIIl.png)   
 )   
 
-http://imgur.com/o8JqIIl
