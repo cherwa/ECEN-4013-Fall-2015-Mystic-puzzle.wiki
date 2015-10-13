@@ -29,26 +29,21 @@ I picked the first choice because it would be able to drive a bigger speaker and
 
 |                | Frequency Response | Power Rating (RMS)   | Audio Format  |
 | -------------  | ------------------ | -------------------- | ------------- |
-| 1st Choice     | 80Hz-20KHz         | 3.3-5V, 20mA-200mA   | .mp3          |
-| Second Choice  | 70Hz-18KHz         | 3.3-5.5V, 20mA-200mA | .OGG          |
+| 1st Choice     | 80Hz-20KHz         | 20 Watt	86dB         | 86dB          |
+| Second Choice  | 70Hz-18KHz         | 15 Watt	85dB         | 85dB          |
 
-	Frequency Response	Power Rating (RMS) 	Sound Level (SPL)
-1st choice 	80Hz-20KHz	20 Watt	86dB
-2nd choice	70Hz-18KHz	15 Watt	85dB
 
 The first choice was a smaller diameter and since it was a 20Watt speaker it matched up to the first choice audio amplifier. 
 
 
 ###Visual
-1st choice; NeoPixel 1/4 60 Ring - WS2812 (https://www.adafruit.com/products/1768)
-2nd choice; WS2812 LED’s (https://www.adafruit.com/products/1379)
-	Interface type	PowerConsumption(MAX)	Package
-1st choice 	1 wire PWM	#LEDX60mA/1000=3.6Amp	15  mounted on PCB
-2nd choice	1 wire PWM	# of LED X60mA / 1000	Individually
+1st choice; NeoPixel 1/4 60 Ring - WS2812 (https://www.adafruit.com/products/1768)  
+2nd choice; WS2812 LED’s (https://www.adafruit.com/products/1379)  
+
+|                | Interface Type | Power Consumption(MAX) | Audio Format        |
+| -------------  | -------------  | --------------------   | -------------       |
+| 1st Choice     | 2-Wire UART    | #LEDX60mA/1000=3.6Amp  | 15  mounted on PCB  |
+| Second Choice  | 2-Wire UART    | # of LED X60mA / 1000  | Individually        |
+
 
 The first choice was chosen because it required less soldering than the second choice which would require each WS2812 to be soldered. The first choice is also mounted on a PCB and when soldered will make a circle and therefore more options for effects would be possible. 
-
-|                | Interface Type | Power Usage          | Audio Format  |
-| -------------  | -------------  | -------------------- | ------------- |
-| 1st Choice     | 2-Wire UART    | 3.3-5V, 20mA-200mA   | .mp3          |
-| Second Choice  | 2-Wire UART    | 3.3-5.5V, 20mA-200mA | .OGG          |
