@@ -65,8 +65,10 @@ Cons: messy time distribution
 #####Initial packaging plan  
 ![(Block)](http://i.imgur.com/O7sMFP2.png)  
  
-Game Plan  
- 
+#####Game Plan  
+
+![(Block)](http://i.imgur.com/rx8xc2J.png)  
+
 Packaging Material  
 3D print it all!  
 
