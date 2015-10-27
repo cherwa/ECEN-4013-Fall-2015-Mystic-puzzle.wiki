@@ -44,7 +44,6 @@ correctly following a set of limitations. If the puzzle is completed incorrectly
 person attempting to solve it. If the puzzle lies incomplete after the time limit limitation is reached it will
 attempt to destroy the person attempting to solve it. 
 
-## Project Description  
 
 
 ## Current Block Diagram  
