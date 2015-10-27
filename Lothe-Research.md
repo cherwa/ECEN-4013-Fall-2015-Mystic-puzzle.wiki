@@ -21,6 +21,12 @@ Each of the IR emitters in Table 1 fit the requirements needed for the Mystic Pu
 
 ##Laser Control
 For the laser control section of the project, the task is to appropriately select the right laser and to set up a laser detection circuit. In order to choose the correct laser, a lot of different things were taken into consideration. The laser has to be strong enough in order to trigger the detection circuit in light but not strong enough to be a hazard. The class 2 laser is a good fit considering it will have enough power and is also considered safe. A class 2 laser is eye safe for unintentional exposures after about 2 ft. It is also considered safe because of the blink reflex. A class 3R laser can also be used if handled correctly. The wavelength of the laser will be 650 nm which produces a red dot. This wavelength was chosen because it is generally cheaper than green and it has a better power requirement. For this project, the laser will run from 1-5mW. Some basic laser safety information can be seen in Figure 3 and Figure 4. 
+
+![(research)](http://i.imgur.com/kA74skj.png)  
+Source:
+[Laser](http://www.amazon.com/Farhop-650nm-Laser-Diode-Module/dp/B00VCR036Q/ref=sr_1_1?s=electronics&ie=UTF8&qid=1445967975&sr=1-1&keywords=3+volt+laser)  
+
+
 ###Laser Safety
 ![(research)](http://i.imgur.com/IgQlYZk.png)  
 Source:
