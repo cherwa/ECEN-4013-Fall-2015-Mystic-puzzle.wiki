@@ -44,8 +44,8 @@ correctly following a set of limitations. If the puzzle is completed incorrectly
 person attempting to solve it. If the puzzle lies incomplete after the time limit limitation is reached it will
 attempt to destroy the person attempting to solve it. 
 
-
-
+##Project Description
+The goal of the project was to create a puzzle that when completed right, would heal the player in the mage system. If they player completed it wrong during the game, they would be stunned and if they could not complete it by the time the time ran out they would die. The projects title is "The Mystic Puzzle". It consists of the player guiding laser, using mirror pieces, around obstacles on a grid. Each time the game is started, the levels would be randomized.  
 ## Current Block Diagram  
 
 ![block](http://i.imgur.com/Xd7k8MN.png "Block Diagram 2.2")  
