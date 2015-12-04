@@ -1,5 +1,6 @@
 #Integration 2
 
+This page shows pictures of the completed puzzle. In the end the puzzle game together with great success. Although there are some things that could of been done different, the team was pleased with the results. 
 ###PCB Board Designs
 ![(proto)](http://i.imgur.com/HJFAJUl.png)    
 ![(proto)](http://i.imgur.com/cWQQBie.png)   
