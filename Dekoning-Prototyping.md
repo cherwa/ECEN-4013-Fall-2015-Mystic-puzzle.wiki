@@ -6,6 +6,9 @@
 ###Motor Control Breakout Board and Schematic  
 ![(proto)](http://i.imgur.com/ybCp0nq.png)  
 
+###Motor Control Board  
+
+![(proto)](http://i.imgur.com/9mAICE9.jpg)  
 
 ### Code for Motor Control 
 
