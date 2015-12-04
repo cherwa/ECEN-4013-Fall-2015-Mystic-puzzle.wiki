@@ -1,5 +1,13 @@
 #IR and Laser Prototyping
 
+##IR and Detection Boards
+
+####Ir Transmit Board
+![(proto)](http://i.imgur.com/LCf4u9n.jpg)  
+
+####Photo Detection board
+![(proto)](http://i.imgur.com/J0n5OqG.jpg)  
+
 ##IR communication
 ![(proto)](http://i.imgur.com/iFGWHH8.png)  
 
