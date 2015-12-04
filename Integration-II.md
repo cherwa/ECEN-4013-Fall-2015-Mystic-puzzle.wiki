@@ -1,7 +1,8 @@
 #Integration 2
 
 ###PCB Board Designs
-****TAKE PHOTOS*****
+![(proto)](http://i.imgur.com/HJFAJUl.png)    
+![(proto)](http://i.imgur.com/cWQQBie.png)   
 
 ##PCB Boards
 ![(proto)](http://i.imgur.com/yoxDkho.jpg)    
