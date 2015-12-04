@@ -1,9 +1,5 @@
 #Power System Prototyping
 
-##PCB Schematic and Board
-![(proto)](http://i.imgur.com/aO9GMlD.png)   
-![(proto)](http://i.imgur.com/4WQhfxf.png)   
-
 ##Voltage and Current Leads
 ![(proto)](http://i.imgur.com/4WQhfxf.png)   
 
