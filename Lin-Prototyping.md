@@ -1,7 +1,9 @@
 #Game Logic Prototyping
 
 ###PIC PCB Board
+![(proto)](http://i.imgur.com/N69K6N3.png)  
 ![(proto)](http://i.imgur.com/bdYzNeH.jpg)    
+   
 
 ###Game Logic  
 ![(proto)](http://i.imgur.com/2IjR2cA.png)    
